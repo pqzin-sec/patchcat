@@ -1,0 +1,10 @@
+# signing keys — never commit
+*.keystore
+*.jks
+
+# build output
+*.apk
+*.idsig
+
+# local machine config
+.env
